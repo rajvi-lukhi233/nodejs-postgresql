@@ -40,20 +40,3 @@ export const findAllUser = (limit = 10, page = 1) => {
     subQuery: false,
   });
 };
-
-export const findAll = (limit, page) => {
-  const skip = (page - 1) * limit;
-  return db.User.findAll({
-    where: id,
-    attributes: ["id", "name", "email"],
-    include: [
-      {
-        model: db.Post,
-        attributes: ["id", "name"],
-      },
-    ],
-    offset: skip,
-    limit: Number(limit),
-    subQuery: false,
-  });
-};

@@ -14,7 +14,7 @@ app.use("/api", indexRoute);
 const startServer = async () => {
   try {
     await connectDb();
-    await db.sequelize.sync();
+    await db.sequelize.sync({ alter: true });
 
     app.listen(port, () => {
       console.log(`server running on port ${port}`);
