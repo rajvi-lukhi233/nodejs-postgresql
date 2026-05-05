@@ -1,0 +1,30 @@
+{
+  "name": "nodejs-postgresql",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --watch --env-file=.env src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rajvi-lukhi233/nodejs-postgresql.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/rajvi-lukhi233/nodejs-postgresql/issues"
+  },
+  "homepage": "https://github.com/rajvi-lukhi233/nodejs-postgresql#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.20.0",
+    "sequelize": "^6.37.8",
+    "smart-response": "^1.0.1"
+  }
+}
